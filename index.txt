@@ -1,1 +1,2 @@
 Olá! Este é o meu primeiro projeto com o Git!
+Git é divertido!
